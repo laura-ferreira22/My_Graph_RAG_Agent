@@ -1,0 +1,10 @@
+[project]
+name = "hospital_neo4j_etl"
+version = "0.1"
+dependencies = [
+   "neo4j (>=5.14,<6.0)",
+   "tenacity (>=8.2,<9.0)"
+]
+
+[project.optional-dependencies]
+dev = ["black", "flake8"]
